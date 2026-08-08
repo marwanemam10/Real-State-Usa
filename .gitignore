@@ -1,0 +1,20 @@
+# Large Data Files (Ignore > 100MB files to prevent GitHub push errors)
+data_set/
+*.csv
+*.zip
+
+# Model Checkpoints & Logs
+catboost_info/
+**/catboost_info/
+*.pkl
+*.h5
+
+# Editor and Environment
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# System Files
+.DS_Store
+Thumbs.db
